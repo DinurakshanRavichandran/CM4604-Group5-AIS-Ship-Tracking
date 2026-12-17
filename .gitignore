@@ -1,0 +1,10 @@
+data/**/*.pkl
+*.pkl
+*.pt
+*.pth
+*.ckpt
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+env/
