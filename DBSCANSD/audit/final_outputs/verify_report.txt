@@ -1,0 +1,37 @@
+
+== out_120000_moving_movingclusters.csv
+  data rows 61,316 | clusters 22 | header occurrences 1 | cluster-index restarts 0
+  lon in [-15,-13.8]: True  lat in [8,9]: True  COG in [0,360]: True
+  SOG > 0.5 for every point: True (min 3.0, max 24.5)
+  vs test_out_moving_clusters.csv: byte-identical (EOL-normalised) = True
+
+== out_120000_moving_gv.csv
+  data rows 451 | clusters 22 | header occurrences 1 | cluster-index restarts 0
+  lon in [-15,-13.8]: True  lat in [8,9]: True  COG in [0,360]: True
+  vs test_out_gv.csv: byte-identical (EOL-normalised) = False
+    differing lines: 80 of 451
+    max |diff| clusterindex    = 0.000e+00
+    max |diff| Longitude       = 0.000e+00
+    max |diff| Latitude        = 0.000e+00
+    max |diff| SOG             = 0.000e+00
+    max |diff| COG             = 0.000e+00
+    max |diff| MedianDistance  = 2.274e-13
+
+== out_70000_moving_movingclusters.csv
+  data rows 59,580 | clusters 22 | header occurrences 1 | cluster-index restarts 0
+  lon in [-15,-13.8]: True  lat in [8,9]: True  COG in [0,360]: True
+  SOG > 0.5 for every point: True (min 3.0, max 24.5)
+  vs test_out_moving_clusters.csv: byte-identical (EOL-normalised) = False
+    row counts differ: 59580 vs 61316
+
+== out_70000_moving_gv.csv
+  data rows 446 | clusters 22 | header occurrences 1 | cluster-index restarts 0
+  lon in [-15,-13.8]: True  lat in [8,9]: True  COG in [0,360]: True
+  vs test_out_gv.csv: byte-identical (EOL-normalised) = False
+    row counts differ: 446 vs 451
+
+== out_70000_stopping_stoppingclusters.csv
+  data rows 9,157 | clusters 1 | header occurrences 1 | cluster-index restarts 0
+  lon in [-15,-13.8]: True  lat in [8,9]: True  COG in [0,360]: True
+  SOG <= 0.5 for every point: True (min 0.0, max 0.5)
+  vs test_out_stoppingclusters.csv: byte-identical (EOL-normalised) = True

@@ -1,0 +1,19 @@
+Toy data points: 81169
+Clustered observations: 61316
+Unique cluster IDs: 22
+Gravity vectors: 451
+Stopping-cluster points: 9157 in 1 cluster(s)
+Points per cluster:
+clusterindex
+13    29018
+8     28464
+1      1356
+0       440
+12      213
+7       166
+16      145
+14      144
+3       135
+5       134
+Name: count, dtype: int64
+saved final_outputs/dbscansd_final_visualization.png
