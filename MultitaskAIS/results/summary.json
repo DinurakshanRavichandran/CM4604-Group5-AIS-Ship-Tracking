@@ -1,0 +1,21 @@
+{
+  "validation_tracks": 1193,
+  "test_tracks": 1271,
+  "validation_mean_loglik": -5.943,
+  "validation_std": 1.706,
+  "test_mean_loglik": -5.887,
+  "test_std": 1.801,
+  "threshold_from_validation": -11.061,
+  "test_tracks_below_validation_threshold": 24,
+  "distinct_vessels_flagged": 16,
+  "threshold_from_test_itself": -11.289,
+  "test_tracks_below_own_threshold": 21,
+  "trajectory_reconstruction_tracks": 20,
+  "run_seconds": {
+    "save_logprob valid": 189,
+    "save_logprob test": 245,
+    "traj_reconstruction": 178
+  },
+  "commit": "b2862f27513f6f9de25d345451cfc00bb21cd9f3",
+  "source_files_unchanged": true
+}

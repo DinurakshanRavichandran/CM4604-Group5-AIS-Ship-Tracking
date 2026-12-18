@@ -1,0 +1,51 @@
+$ -W ignore C:\Users\Siyumi Jayawardhane\OneDrive - Informatics Institute of Technology\4th year new\Research Trends\CW\MultitaskAIS\multitaskAIS.py --mode=traj_reconstruction --testset_name=ct_2017010203_10_20/ct_2017010203_10_20_valid_sub20.pkl --batch_size=1 --dataset_dir=./data/ --trainingset_name=ct_2017010203_10_20/ct_2017010203_10_20_train.pkl --lat_min=47.5 --lat_max=49.5 --lon_min=-7.0 --lon_max=-4.0 --latent_size=100 --num_samples=16
+
+C:\Users\Siyumi Jayawardhane\miniconda3\envs\multitaskais\lib\site-packages\sonnet\__init__.py:57: PendingDeprecationWarning: The Spec() class will be removed in 3.1; use SimpleSpec() instead.
+  version_spec = semantic_version.Spec('>=' + min_version)
+C:\Users\Siyumi Jayawardhane\miniconda3\envs\multitaskais\lib\site-packages\tensorflow\python\util\tf_inspect.py:75: DeprecationWarning: inspect.getargspec() is deprecated since Python 3.0, use inspect.signature() or inspect.getfullargspec()
+  return _inspect.getargspec(target)
+C:\Users\Siyumi Jayawardhane\miniconda3\envs\multitaskais\lib\site-packages\tensorflow\python\util\tf_inspect.py:75: DeprecationWarning: inspect.getargspec() is deprecated since Python 3.0, use inspect.signature() or inspect.getfullargspec()
+  return _inspect.getargspec(target)
+C:\Users\Siyumi Jayawardhane\miniconda3\envs\multitaskais\lib\site-packages\tensorflow\python\util\tf_inspect.py:75: DeprecationWarning: inspect.getargspec() is deprecated since Python 3.0, use inspect.signature() or inspect.getfullargspec()
+  return _inspect.getargspec(target)
+C:\Users\Siyumi Jayawardhane\miniconda3\envs\multitaskais\lib\site-packages\tensorflow\python\util\tf_inspect.py:75: DeprecationWarning: inspect.getargspec() is deprecated since Python 3.0, use inspect.signature() or inspect.getfullargspec()
+  return _inspect.getargspec(target)
+C:\Users\Siyumi Jayawardhane\miniconda3\envs\multitaskais\lib\site-packages\tensorflow\python\util\tf_inspect.py:75: DeprecationWarning: inspect.getargspec() is deprecated since Python 3.0, use inspect.signature() or inspect.getfullargspec()
+  return _inspect.getargspec(target)
+C:\Users\Siyumi Jayawardhane\miniconda3\envs\multitaskais\lib\site-packages\tensorflow\python\util\tf_inspect.py:75: DeprecationWarning: inspect.getargspec() is deprecated since Python 3.0, use inspect.signature() or inspect.getfullargspec()
+  return _inspect.getargspec(target)
+C:\Users\Siyumi Jayawardhane\miniconda3\envs\multitaskais\lib\site-packages\tensorflow\python\util\tf_inspect.py:75: DeprecationWarning: inspect.getargspec() is deprecated since Python 3.0, use inspect.signature() or inspect.getfullargspec()
+  return _inspect.getargspec(target)
+C:\Users\Siyumi Jayawardhane\miniconda3\envs\multitaskais\lib\site-packages\tensorflow\python\util\tf_inspect.py:75: DeprecationWarning: inspect.getargspec() is deprecated since Python 3.0, use inspect.signature() or inspect.getfullargspec()
+  return _inspect.getargspec(target)
+WARNING:tensorflow:From C:\Users\Siyumi Jayawardhane\OneDrive - Informatics Institute of Technology\4th year new\Research Trends\CW\MultitaskAIS\distribution_utils.py:34: calling reduce_sum (from tensorflow.python.ops.math_ops) with keep_dims is deprecated and will be removed in a future version.
+Instructions for updating:
+keep_dims is deprecated, use keepdims instead
+2026-12-18 19:21:50.497589: I tensorflow/core/platform/cpu_feature_guard.cc:141] Your CPU supports instructions that this TensorFlow binary was not compiled to use: AVX2
+Training set: ./data/ct_2017010203_10_20/ct_2017010203_10_20_train.pkl
+Test set: ./data/ct_2017010203_10_20/ct_2017010203_10_20_valid_sub20.pkl
+Global step:  80002
+Reconstructing AIS tracks...
+
+  0%|          | 0/20 [00:00<?, ?it/s]
+  5%|▌         | 1/20 [00:12<03:58, 12.55s/it]
+ 10%|█         | 2/20 [00:26<03:57, 13.19s/it]
+ 15%|█▌        | 3/20 [00:40<03:55, 13.88s/it]
+ 20%|██        | 4/20 [00:47<02:54, 10.93s/it]
+ 25%|██▌       | 5/20 [00:55<02:28,  9.87s/it]
+ 30%|███       | 6/20 [01:02<02:07,  9.07s/it]
+ 35%|███▌      | 7/20 [01:09<01:46,  8.18s/it]
+ 40%|████      | 8/20 [01:15<01:32,  7.68s/it]
+ 45%|████▌     | 9/20 [01:20<01:13,  6.64s/it]
+ 50%|█████     | 10/20 [01:23<00:57,  5.73s/it]
+ 55%|█████▌    | 11/20 [01:27<00:44,  4.99s/it]
+ 60%|██████    | 12/20 [01:30<00:36,  4.53s/it]
+ 65%|██████▌   | 13/20 [01:34<00:29,  4.28s/it]
+ 70%|███████   | 14/20 [01:37<00:24,  4.05s/it]
+ 75%|███████▌  | 15/20 [01:41<00:19,  3.92s/it]
+ 80%|████████  | 16/20 [01:44<00:14,  3.72s/it]
+ 85%|████████▌ | 17/20 [01:48<00:10,  3.63s/it]
+ 90%|█████████ | 18/20 [01:51<00:07,  3.70s/it]
+ 95%|█████████▌| 19/20 [01:55<00:03,  3.76s/it]
+100%|██████████| 20/20 [01:59<00:00,  3.72s/it]
+100%|██████████| 20/20 [01:59<00:00,  5.97s/it]
