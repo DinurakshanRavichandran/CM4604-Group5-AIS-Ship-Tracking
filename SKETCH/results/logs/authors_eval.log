@@ -1,0 +1,15 @@
+model initialization...
+Loading NOAA data from ./data_1_13/210238000.csv...:   0%|          | 0/1 [00:00<?, ?it/s]Loading NOAA data from ./data_1_13/210238000.csv...: 100%|██████████| 1/1 [00:00<00:00, 39.07it/s]
+Loading NOAA data from ./data_1_13/210279000.csv...:   0%|          | 0/1 [00:00<?, ?it/s]Loading NOAA data from ./data_1_13/210279000.csv...: 100%|██████████| 1/1 [00:00<00:00, 499.44it/s]
+Loading NOAA data from ./data_1_13/356285000.csv...:   0%|          | 0/1 [00:00<?, ?it/s]Loading NOAA data from ./data_1_13/356285000.csv...: 100%|██████████| 1/1 [00:00<00:00, 199.91it/s]
+Loading NOAA data from ./data_1_13/414062000.csv...:   0%|          | 0/1 [00:00<?, ?it/s]Loading NOAA data from ./data_1_13/414062000.csv...: 100%|██████████| 1/1 [00:00<00:00, 166.52it/s]
+Loading NOAA data from ./data_1_13/414066000.csv...:   0%|          | 0/1 [00:00<?, ?it/s]Loading NOAA data from ./data_1_13/414066000.csv...: 100%|██████████| 1/1 [00:00<00:00, 142.03it/s]
+Loading NOAA data from ./data_1_13/636015239.csv...:   0%|          | 0/1 [00:00<?, ?it/s]Loading NOAA data from ./data_1_13/636015239.csv...: 100%|██████████| 1/1 [00:00<00:00, 250.26it/s]
+Total public samples from 6 files: 560
+Public data loader created
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:13<00:00, 13.15s/it]100%|██████████| 1/1 [00:13<00:00, 13.15s/it]
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:12<00:38, 12.90s/it] 50%|█████     | 2/4 [00:25<00:25, 12.76s/it] 75%|███████▌  | 3/4 [00:38<00:12, 12.62s/it]100%|██████████| 4/4 [00:46<00:00, 11.05s/it]100%|██████████| 4/4 [00:46<00:00, 11.66s/it]
+共计 560条轨迹
+Average Loss: 0.0002805386037964906
+Average Frechet Distance: 0.9673586300441197
+Average Curvature: 1.3744212495631863e-05

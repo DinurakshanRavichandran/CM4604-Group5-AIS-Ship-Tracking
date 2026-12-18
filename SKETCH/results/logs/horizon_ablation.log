@@ -1,0 +1,40 @@
+device: cuda (NVIDIA GeForce RTX 5060 Laptop GPU)
+Loading NOAA data from C:\Users\LOQ\Documents\Campus\4th Year\RT\CM4604-Group5-AIS-Ship-Tracking\SKETCH\original_code\data_1_13\210238000.csv...:   0%|          | 0/1 [00:00<?, ?it/s]Loading NOAA data from C:\Users\LOQ\Documents\Campus\4th Year\RT\CM4604-Group5-AIS-Ship-Tracking\SKETCH\original_code\data_1_13\210238000.csv...: 100%|██████████| 1/1 [00:00<00:00, 200.00it/s]
+Loading NOAA data from C:\Users\LOQ\Documents\Campus\4th Year\RT\CM4604-Group5-AIS-Ship-Tracking\SKETCH\original_code\data_1_13\210279000.csv...:   0%|          | 0/1 [00:00<?, ?it/s]Loading NOAA data from C:\Users\LOQ\Documents\Campus\4th Year\RT\CM4604-Group5-AIS-Ship-Tracking\SKETCH\original_code\data_1_13\210279000.csv...: 100%|██████████| 1/1 [00:00<00:00, 500.69it/s]
+Loading NOAA data from C:\Users\LOQ\Documents\Campus\4th Year\RT\CM4604-Group5-AIS-Ship-Tracking\SKETCH\original_code\data_1_13\356285000.csv...:   0%|          | 0/1 [00:00<?, ?it/s]Loading NOAA data from C:\Users\LOQ\Documents\Campus\4th Year\RT\CM4604-Group5-AIS-Ship-Tracking\SKETCH\original_code\data_1_13\356285000.csv...: 100%|██████████| 1/1 [00:00<00:00, 199.38it/s]
+Loading NOAA data from C:\Users\LOQ\Documents\Campus\4th Year\RT\CM4604-Group5-AIS-Ship-Tracking\SKETCH\original_code\data_1_13\414062000.csv...:   0%|          | 0/1 [00:00<?, ?it/s]Loading NOAA data from C:\Users\LOQ\Documents\Campus\4th Year\RT\CM4604-Group5-AIS-Ship-Tracking\SKETCH\original_code\data_1_13\414062000.csv...: 100%|██████████| 1/1 [00:00<00:00, 163.62it/s]
+Loading NOAA data from C:\Users\LOQ\Documents\Campus\4th Year\RT\CM4604-Group5-AIS-Ship-Tracking\SKETCH\original_code\data_1_13\414066000.csv...:   0%|          | 0/1 [00:00<?, ?it/s]Loading NOAA data from C:\Users\LOQ\Documents\Campus\4th Year\RT\CM4604-Group5-AIS-Ship-Tracking\SKETCH\original_code\data_1_13\414066000.csv...: 100%|██████████| 1/1 [00:00<00:00, 199.62it/s]
+Loading NOAA data from C:\Users\LOQ\Documents\Campus\4th Year\RT\CM4604-Group5-AIS-Ship-Tracking\SKETCH\original_code\data_1_13\636015239.csv...:   0%|          | 0/1 [00:00<?, ?it/s]Loading NOAA data from C:\Users\LOQ\Documents\Campus\4th Year\RT\CM4604-Group5-AIS-Ship-Tracking\SKETCH\original_code\data_1_13\636015239.csv...: 100%|██████████| 1/1 [00:00<00:00, 499.62it/s]
+Total public samples from 6 files: 560
+Public data loader created
+sketch [test]:   0%|          | 0/1 [00:00<?, ?it/s]sketch [test]: 100%|██████████| 1/1 [00:35<00:00, 35.71s/it]sketch [test]: 100%|██████████| 1/1 [00:35<00:00, 35.71s/it]
+sketch [train]:   0%|          | 0/4 [00:00<?, ?it/s]sketch [train]:  25%|██▌       | 1/4 [00:28<01:26, 28.78s/it]sketch [train]:  50%|█████     | 2/4 [00:57<00:56, 28.48s/it]sketch [train]:  75%|███████▌  | 3/4 [01:27<00:29, 29.34s/it]sketch [train]: 100%|██████████| 4/4 [01:52<00:00, 27.69s/it]sketch [train]: 100%|██████████| 4/4 [01:52<00:00, 28.15s/it]
+{'variant': 'sketch', 'label': 'SKETCH (retrieved NKP)', 'windows': 560, 'mse_rad2': 0.0002805386037964906, 'frechet_deg': 0.9673586300441197, 'curv_mse': 1.9779130213594598e-05, 'ade_km': 40.43568158830915, 'fde_km': 96.58599766322544, 'seconds': 148.4}
+random_nkp [test]:   0%|          | 0/1 [00:00<?, ?it/s]random_nkp [test]: 100%|██████████| 1/1 [00:32<00:00, 32.54s/it]random_nkp [test]: 100%|██████████| 1/1 [00:32<00:00, 32.54s/it]
+random_nkp [train]:   0%|          | 0/4 [00:00<?, ?it/s]random_nkp [train]:  25%|██▌       | 1/4 [00:28<01:25, 28.35s/it]random_nkp [train]:  50%|█████     | 2/4 [00:56<00:56, 28.44s/it]random_nkp [train]:  75%|███████▌  | 3/4 [01:25<00:28, 28.33s/it]random_nkp [train]: 100%|██████████| 4/4 [01:49<00:00, 26.83s/it]random_nkp [train]: 100%|██████████| 4/4 [01:49<00:00, 27.40s/it]
+{'variant': 'random_nkp', 'label': 'Random NKP', 'windows': 560, 'mse_rad2': 0.002429977458502565, 'frechet_deg': 3.600797326224191, 'curv_mse': 0.000916734454429908, 'ade_km': 174.43994838169644, 'fde_km': 364.27061244419644, 'seconds': 142.1}
+wrong_nkp [test]:   0%|          | 0/1 [00:00<?, ?it/s]wrong_nkp [test]: 100%|██████████| 1/1 [00:34<00:00, 34.85s/it]wrong_nkp [test]: 100%|██████████| 1/1 [00:34<00:00, 34.85s/it]
+wrong_nkp [train]:   0%|          | 0/4 [00:00<?, ?it/s]wrong_nkp [train]:  25%|██▌       | 1/4 [00:28<01:26, 28.92s/it]wrong_nkp [train]:  50%|█████     | 2/4 [00:57<00:57, 28.78s/it]wrong_nkp [train]:  75%|███████▌  | 3/4 [01:26<00:28, 28.88s/it]wrong_nkp [train]: 100%|██████████| 4/4 [01:51<00:00, 27.28s/it]wrong_nkp [train]: 100%|██████████| 4/4 [01:51<00:00, 27.86s/it]
+{'variant': 'wrong_nkp', 'label': 'Wrong NKP (least similar)', 'windows': 560, 'mse_rad2': 0.0035337784992797035, 'frechet_deg': 5.539888817923409, 'curv_mse': 3.0270802277040534e-05, 'ade_km': 266.97771693638396, 'fde_km': 554.6429827008928, 'seconds': 146.3}
+oracle_endpoint [test]:   0%|          | 0/1 [00:00<?, ?it/s]oracle_endpoint [test]: 100%|██████████| 1/1 [00:32<00:00, 32.85s/it]oracle_endpoint [test]: 100%|██████████| 1/1 [00:32<00:00, 32.86s/it]
+oracle_endpoint [train]:   0%|          | 0/4 [00:00<?, ?it/s]oracle_endpoint [train]:  25%|██▌       | 1/4 [00:29<01:27, 29.02s/it]oracle_endpoint [train]:  50%|█████     | 2/4 [00:57<00:57, 28.63s/it]oracle_endpoint [train]:  75%|███████▌  | 3/4 [01:25<00:28, 28.28s/it]oracle_endpoint [train]: 100%|██████████| 4/4 [01:50<00:00, 26.97s/it]oracle_endpoint [train]: 100%|██████████| 4/4 [01:50<00:00, 27.55s/it]
+{'variant': 'oracle_endpoint', 'label': 'True 12 h endpoint as NKP', 'windows': 560, 'mse_rad2': 0.0011313191748091153, 'frechet_deg': 2.449746649605887, 'curv_mse': 2.2909408809417593e-05, 'ade_km': 105.85000871930804, 'fde_km': 240.53944614955358, 'seconds': 143.1}
+        variant                     label  windows  mse_rad2  frechet_deg  curv_mse     ade_km     fde_km  seconds
+         sketch    SKETCH (retrieved NKP)      560  0.000281     0.967359  0.000020  40.435682  96.585998    148.4
+     random_nkp                Random NKP      560  0.002430     3.600797  0.000917 174.439948 364.270612    142.1
+      wrong_nkp Wrong NKP (least similar)      560  0.003534     5.539889  0.000030 266.977717 554.642983    146.3
+oracle_endpoint True 12 h endpoint as NKP      560  0.001131     2.449747  0.000023 105.850009 240.539446    143.1
+variant  oracle_endpoint  random_nkp  sketch  wrong_nkp
+hour                                                   
+1                   6.56       17.51    3.55      24.98
+2                  17.43       44.73    5.80      66.50
+3                  34.59       74.77   10.50     114.31
+4                  55.89      106.06   18.26     164.16
+5                  78.10      138.45   26.85     214.04
+6                 100.01      171.33   36.23     263.99
+7                 122.81      204.37   46.16     313.87
+8                 145.86      237.20   56.16     363.20
+9                 169.25      268.97   66.14     411.99
+10                192.86      300.83   76.16     460.84
+11                216.52      332.30   86.39     508.09
+12                240.54      364.27   96.59     554.64
