@@ -1,0 +1,1 @@
+java -cp ../../DBSCANSD-master/src boliu.dbscansd.Main ../../DBSCANSD-master/src/toy_data.csv out_70000_moving 70000 0.03 50 2 2.5 0
